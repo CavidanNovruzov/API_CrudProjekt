@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11408.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "API_CrudProject", "API_CrudProject\API_CrudProject.csproj", "{09C551C7-0DA8-18C9-61B1-70A18FE46500}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{09C551C7-0DA8-18C9-61B1-70A18FE46500}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09C551C7-0DA8-18C9-61B1-70A18FE46500}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09C551C7-0DA8-18C9-61B1-70A18FE46500}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09C551C7-0DA8-18C9-61B1-70A18FE46500}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E115BC19-7554-4DB2-8358-32B1B2A40E99}
+	EndGlobalSection
+EndGlobal
